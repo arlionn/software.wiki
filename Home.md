@@ -9,7 +9,8 @@
 ----
 ### 基本链接
 
-- [连玉君岭院主页](http://www.lingnan.net/intranet/teachinfo/dispuser.asp?name=lianyj) | [连玉君Stata博客](http://sina.lt/fbVn) | [知乎-连玉君Stata专栏](https://zhuanlan.zhihu.com/arlion) | [简书-Stata连享会](http://www.jianshu.com/u/69a30474ef33)
+- [连玉君岭院主页](http://www.lingnan.net/intranet/teachinfo/dispuser.asp?name=lianyj) | [连玉君Stata博客](http://sina.lt/fbVn)
+- [知乎-连玉君Stata专栏](https://zhuanlan.zhihu.com/arlion) | [简书-Stata连享会](http://www.jianshu.com/u/69a30474ef33)
 
 ---
 ### Stata
