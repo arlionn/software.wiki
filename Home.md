@@ -9,36 +9,38 @@
 ----
 ### 基本链接
 
-- [连玉君岭院主页](http://www.lingnan.net/intranet/teachinfo/dispuser.asp?name=lianyj) | [连玉君Stata博客](http://sina.lt/fbVn) | [连玉君知乎Stata专栏](https://zhuanlan.zhihu.com/arlion)
+- [连玉君岭院主页](http://www.lingnan.net/intranet/teachinfo/dispuser.asp?name=lianyj) | [连玉君Stata博客](http://sina.lt/fbVn) | [知乎-连玉君Stata专栏](https://zhuanlan.zhihu.com/arlion) | [简书-Stata连享会](http://www.jianshu.com/u/69a30474ef33)
 
 ---
-### Stata培训
+### Stata
 
 - Stata 视频：[在线 Stata 课程](http://www.peixun.net/author/3.html) | [优酷Stata公开课](http://i.youku.com/arlion)
 
 - 现场培训: [Stata初级班](http://www.peixun.net/view/307_detail.html) |  [Stata高级班](http://www.peixun.net/view/308_detail.html)
 
+- 简书：[Stata连享会专栏](http://www.jianshu.com/c/15a8cd1211dc) | [连玉君-简书](http://www.jianshu.com/u/69a30474ef33)
 
 ---
 ### 已发表博客文章
 
-- [高考那年，擦肩而过的军校](http://blog.leanote.com/post/arlionn@163.com/9f7640965e46)
+- [高考那年，擦肩而过的军校](http://blog.leanote.com/post/arlionn@163.com/gaokao)
 - [Stata连享会——论文那点事：性感的题目](https://mp.weixin.qq.com/s?__biz=MzAwMzk4ODUzOQ==&mid=2247483668&idx=1&sn=5276b9ededdaaf39ba3127849bcc13a8&chksm=9b338c40ac440556d30257a97564a20be878a725c7a9874ad3cb2e458a93e739ed88bdb30bbe##)
 
-- [教师利器：ZoomIt 4.5 屏幕缩放小软件 ](http://blog.leanote.com/post/arlionn@163.com/caea315156dd)
+- [教师利器：ZoomIt 4.5 屏幕缩放小软件 ](http://blog.leanote.com/post/arlionn@163.com/Zoomit)
 
 ---
 ### Markdown 相关
 
-- 编辑器：[ST3 中文网](http://www.sublimetextcn.com/3/) | [Stata-ST3](https://github.com/mattiasnordin/StataEditor) | [typora](https://typora.io/) | [Madoko](https://www.madoko.net/)
+- 编辑器：[ST3 中文网](http://www.sublimetextcn.com/3/) | [Stata-ST3](https://github.com/mattiasnordin/StataEditor) | [typora](https://typora.io/) | [Madoko](https://www.madoko.net/) | [atom-china](https://atom-china.org/)
 - HTML &rarr; Markdown :  [to-Markdown](https://github.com/domchristie/to-Markdown )  |  [BeJSON](http://www.bejson.com/convert/html2markdown/)  | [aTool](http://www.atool.org/html2markdown.php) 
 - 蚂蚁: [Leanote 教程集 Leanote manuals ](http://leanote.leanote.com/post/Leanote-manual-project)
 - MD Math: [leanote 记数学公式](http://xiang.leanote.com/post/introduction-to-mathjax-and-latex-expression)
+- [在线生成MD表格](http://www.tablesgenerator.com/markdown_tables) | [HTML特殊字符](http://www.jb51.net/onlineread/htmlchar.htm)
 
 ---
 ### Stata & Papers
 
-- [百度学术](http://xueshu.baidu.com/) | [Google学术](https://scholar.glgoo.org/) | [Sci-hub](http://www.sci-hub.cc/)
+- [百度学术](http://xueshu.baidu.com/) | [Google学术](https://scholar.glgoo.org/) | [Sci-hub ](http://www.sci-hub.cc/), [2](http://sci-hub.ac/), [3](http://sci-hub.bz/), [4](http://sci-hub.ac/)
 
 - Stata Data_Codes:  [Harvard dataverse][harvd] | [JFE][jfe] | [Angrist][Ang1] | [Daron Acemoglu][acem]| [github][git1] | [Yahoo-github][yahoogit]
 
@@ -68,9 +70,9 @@
 - [小众软件](http://www.appinn.com/)
 - 短域名-云盘： [百度短网址](http://dwz.cn/) | [新浪短网址](http://dwz.wailian.work/) | [SOSO云盘](http://www.sosoyunpan.com/)
 - 屏幕缩放：[ZoomIt 4.5](http://blog.leanote.com/post/arlionn@163.com/caea315156dd) or [mygithub](https://github.com/arlionn/software/blob/master/README.md)  
-- 动画GIF制作：[ScreenToGif](http://www.oschina.net/p/screentogif) |  [录制屏幕成 Gif 软件](https://www.zhihu.com/question/47403612?sort=created)
+- 动画GIF制作：[ScreenToGif](http://www.screentogif.com/?l=zh_cn) |  [ScreenToGif用户指南](https://github.com/NickeManarin/ScreenToGif/wiki/help)
 - 文件管理：[Q-Dir](http://www.softwareok.com/?Download=Q-Dir&goto=../Download/Q-Dir_Installer.zip) | [Everything](https://pan.baidu.com/s/1i5QmlAd)
-
+- HEX&rarr;RGB [颜色转换](http://www.bejson.com/convert/rgbhex/)
 - 微信平台：[Stata连享会](https://mp.weixin.qq.com/advanced/selfmenu?action=index&t=advanced/menu-setting&token=971642850&lang=zh_CN) | [在线 aTool 微信编辑器](http://wx.atool.org/#) | [md-barretlee](http://md.barretlee.com/)
 
 - PDF: [PDF解密](https://www.pdfcrack.com/)
@@ -81,7 +83,7 @@
 - [公务机票](www.gpticket.org) | [本科教务](http://ecampus.sysu.edu.cn/jwglxt/) | [研究生教务](http://ecampus.sysu.edu.cn/portal/)
 
 ---
-### 欢迎关注 Stata连享会
+### 我的二维码
 ![Stata连享会二维码](http://wx1.sinaimg.cn/mw690/8abf9554gy1fj9p14l9lkj20m30d50u3.jpg "扫码关注 Stata 连享会")
 
 
