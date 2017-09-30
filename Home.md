@@ -21,7 +21,7 @@
 
 
 ---
-### 已发表博客文章
+### Stata连享会博客文章
 
 - [Stata快捷键GIF：键盘就是你的武器](http://www.jianshu.com/u/69a30474ef33/p/813568a223e2)
 - [一个博士生该掌握哪些基本工具(武器)？](http://www.jianshu.com/u/69a30474ef33/p/90d6a54e35a5)
