@@ -9,7 +9,7 @@
 ----
 ### 基本链接
 
-- [连玉君岭院主页](http://www.lingnan.net/intranet/teachinfo/dispuser.asp?name=lianyj) | [连玉君Stata博客](http://sina.lt/fbVn)
+- [连玉君岭院主页](http://www.lingnan.net/intranet/teachinfo/dispuser.asp?name=lianyj) 
 - [知乎-连玉君Stata专栏](https://zhuanlan.zhihu.com/arlion) | [简书-Stata连享会](http://www.jianshu.com/u/69a30474ef33)
 
 ---
@@ -19,15 +19,20 @@
 
 - 现场培训: [Stata初级班](http://www.peixun.net/view/307_detail.html) |  [Stata高级班](http://www.peixun.net/view/308_detail.html)
 
-- 简书：[Stata连享会专栏](http://www.jianshu.com/c/15a8cd1211dc) | [连玉君-简书](http://www.jianshu.com/u/69a30474ef33)
 
 ---
 ### 已发表博客文章
 
-- [高考那年，擦肩而过的军校](http://blog.leanote.com/post/arlionn@163.com/gaokao)
-- [Stata连享会——论文那点事：性感的题目](https://mp.weixin.qq.com/s?__biz=MzAwMzk4ODUzOQ==&mid=2247483668&idx=1&sn=5276b9ededdaaf39ba3127849bcc13a8&chksm=9b338c40ac440556d30257a97564a20be878a725c7a9874ad3cb2e458a93e739ed88bdb30bbe##)
-
-- [教师利器：ZoomIt 4.5 屏幕缩放小软件 ](http://blog.leanote.com/post/arlionn@163.com/Zoomit)
+- [Stata快捷键GIF：键盘就是你的武器](http://www.jianshu.com/u/69a30474ef33/p/813568a223e2)
+- [一个博士生该掌握哪些基本工具(武器)？](http://www.jianshu.com/u/69a30474ef33/p/90d6a54e35a5)
+- [DSGE 模型的 Stata 实现](http://www.jianshu.com/u/69a30474ef33/p/4579812bd0f7)
+- [第一届stata中国用户大会嘉宾PDF讲稿下载](http://www.jianshu.com/u/69a30474ef33/p/db46fae3fd95)
+- [彼此不再煎熬-如何做好毕业答辩陈述？](http://www.jianshu.com/u/69a30474ef33/p/086f9cf2cc30)
+- [连玉君 Markdown 笔记](http://www.jianshu.com/u/69a30474ef33/p/db1d26af109d)
+- [如何处理时间序列中的日期间隔 (with gaps) 问题？](http://www.jianshu.com/u/69a30474ef33/p/1c8423ee6c13)
+- [使用 -import fred- 命令导入联邦储备经济数据库 (FRED)](http://www.jianshu.com/u/69a30474ef33/p/87e4dae27864)
+- [高考那年，擦肩而过的军校](http://www.jianshu.com/u/69a30474ef33/p/fe79b4aa8b48)
+- [教师利器：ZoomIt 4.5 屏幕缩放小软件](https://zhuanlan.zhihu.com/p/29162120)
 
 ---
 ### Markdown 相关
